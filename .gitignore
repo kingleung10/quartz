@@ -12,3 +12,6 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# 多站点构建产物（deploy.sh 生成）
+.deploy-out/
